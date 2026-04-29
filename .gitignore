@@ -1,0 +1,35 @@
+﻿# Java
+target/
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Node
+node_modules/
+dist/
+
+# Env
+.env
+*.local
+application-prod.properties
+
+# OS
+Thumbs.db
+
+# H2 database
+*.mv.db
+*.trace.db
+
+# Deploy artifacts (build from source)
+deploy/frontend-dist/
+deploy/survey-frontend-dist.zip
+
+# IDE
+.vscode/
