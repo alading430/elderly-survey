@@ -8,7 +8,6 @@
         将直接为社区养老服务中心的建设提供参考。
       </p>
       <div style="color:#999;font-size:13px;margin-bottom:24px;">
-        <p>问卷编号：{{ surveyId }}</p>
         <p>提交时间：{{ submitTime }}</p>
       </div>
       <button class="btn btn-primary" @click="closePage">关闭</button>
@@ -18,15 +17,9 @@
 
 <script setup>
 import { ref } from 'vue'
-import { useRoute } from 'vue-router'
-
-const route = useRoute()
-const surveyId = route.params.id || '-'
 const submitTime = ref(new Date().toLocaleString('zh-CN'))
-
 const closePage = () => {
   window.close()
-  // 如果window.close无效，回退到首页
-  window.location.href = '/'
+  window.location.href = '/survey/'
 }
 </script>

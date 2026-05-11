@@ -21,6 +21,6 @@ import { useRouter } from 'vue-router'
 const router = useRouter()
 
 const startSurvey = () => {
-  router.push('/survey/1')
+  router.push('/survey/0')
 }
 </script>

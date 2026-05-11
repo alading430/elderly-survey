@@ -103,6 +103,16 @@ public class SurveyController {
         return ApiResponse.success(result);
     }
 
+    /**
+     * 获取某个服务项的需求详情（选了该服务的所有用户的完整填写数据）
+     */
+    @GetMapping("/analysis/{surveyId}/filter-service")
+    public ApiResponse<Map<String, Object>> filterByService(
+            @PathVariable Long surveyId,
+            @RequestParam String service) {
+        return ApiResponse.success(surveyService.filterByService(surveyId, service));
+    }
+
     // ========== 健康检查 ==========
 
     @GetMapping("/ping")
