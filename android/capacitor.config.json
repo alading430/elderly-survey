@@ -1,0 +1,34 @@
+{
+  "appId": "com.bc108.elderly.survey",
+  "appName": "社区养老调研",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://bc108.com/survey/",
+    "hostname": "bc108.com",
+    "androidScheme": "https",
+    "allowNavigation": [
+      "bc108.com",
+      "8.130.125.158"
+    ],
+    "cleartext": false
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "",
+      "keystoreAlias": ""
+    }
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#4A90D9",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DEFAULT",
+      "backgroundColor": "#4A90D9"
+    }
+  }
+}

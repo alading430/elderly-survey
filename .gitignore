@@ -33,3 +33,13 @@ deploy/survey-frontend-dist.zip
 
 # IDE
 .vscode/
+
+# Android
+android/node_modules/
+android/android/.gradle/
+android/android/app/build/
+android/android/capacitor-cordova-android-plugins/
+android/android/local.properties
+*.apk
+*.hprof
+*.tar.gz
