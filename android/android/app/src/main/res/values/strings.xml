@@ -1,4 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">社区养老调研</string>
+    <string name="admin_app_name">管理后台</string>
 </resources>
