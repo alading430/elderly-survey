@@ -43,3 +43,4 @@ android/android/local.properties
 *.apk
 *.hprof
 *.tar.gz
+android-backup/
